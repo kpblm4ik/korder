@@ -1,12 +1,13 @@
 {
   "id": "./",
-  "name": "Untitled BIM Modeler",
-  "short_name": "BMU",
+  "name": "Korder",
+  "short_name": "Korder",
+  "description": "Korder — BIM/CAD модельер",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#bb0000",
+  "theme_color": "#d80000",
   "icons": [
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
